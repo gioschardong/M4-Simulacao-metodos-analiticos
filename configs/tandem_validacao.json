@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "max_random": 100000,
+  "queues": [
+    {
+      "id": "Q1",
+      "arrival_interval": [1.0, 4.0],
+      "first_arrival": 1.5,
+      "service_interval": [3.0, 4.0],
+      "servers": 2,
+      "capacity": 3,
+      "routes": [
+        {
+          "to": "Q2",
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "id": "Q2",
+      "service_interval": [2.0, 3.0],
+      "servers": 1,
+      "capacity": 5,
+      "routes": []
+    }
+  ]
+}

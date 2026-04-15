@@ -1,0 +1,26 @@
+Tempo global da simulacao: 62853.581316
+Aleatorios utilizados: 100000
+
+Fila Q1
+Servidores: 2
+Capacidade: 3
+Perdas: 59
+Clientes ao final: 2
+Estado | Tempo acumulado | Probabilidade
+     0 |     1273.292312 |     0.020258
+     1 |    35358.300196 |     0.562550
+     2 |    24213.118249 |     0.385231
+     3 |     2008.870560 |     0.031961
+
+Fila Q2
+Servidores: 1
+Capacidade: 5
+Perdas: 385
+Clientes ao final: 2
+Estado | Tempo acumulado | Probabilidade
+     0 |     1193.521271 |     0.018989
+     1 |    11934.198006 |     0.189873
+     2 |    16574.957770 |     0.263707
+     3 |    15322.592180 |     0.243782
+     4 |    13574.489984 |     0.215970
+     5 |     4253.822106 |     0.067678
